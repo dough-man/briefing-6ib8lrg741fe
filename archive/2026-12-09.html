@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>아침 브리핑 12/9</title>
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<meta name="theme-color" content="#f43f5e"><style>
+:root{--bg:#f6f4f1;--card:#fff;--ink:#1f2328;--sub:#5b6470;--line:#e7e2db;--accent:#c2410c;
+--hero1:#fde7d3;--hero2:#fff4e8;--up:#d92d20;--down:#2563eb;--shadow:0 1px 3px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.05)}
+@media (prefers-color-scheme:dark){:root{--bg:#14110f;--card:#1f1b18;--ink:#f1ece6;--sub:#b3aba2;--line:#332d28;
+--accent:#fb923c;--hero1:#3a2417;--hero2:#2a1d14;--up:#f87171;--down:#60a5fa;--shadow:none}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 48px}
+header{padding:8px 2px 14px}header .date{color:var(--sub);font-size:13px}
+header h1{margin:2px 0 0;font-size:22px;letter-spacing:-.02em}
+h2{font-size:16px;margin:26px 2px 10px}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.hero-text p{margin:0 0 4px;font-size:17px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{background:var(--card);border-radius:999px;padding:6px 12px;font-size:13px;box-shadow:var(--shadow)}
+.commute{font-size:13px;color:var(--sub);margin-top:6px}
+.strip{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-top:14px;overflow-x:auto}
+.day{background:var(--card);border-radius:12px;padding:8px 2px;text-align:center;min-width:44px;display:flex;flex-direction:column;gap:2px}
+.day .dow{font-size:12px;color:var(--sub)}.day .md{font-size:11px;color:var(--sub)}.day .ico{font-size:20px}.day .t{font-size:12px}.day .t b{font-size:13px}
+.day .w{font-size:11px;min-height:16px}.day i{font-style:normal}
+.weekend{background:var(--card);border-radius:14px;padding:12px 14px;margin-top:12px;box-shadow:var(--shadow)}.weekend b{font-size:14px}.weekend p{margin:4px 0 0;font-size:14px}
+.weekline{font-size:13px;color:var(--sub);margin:12px 0 0}
+.grid{display:grid;gap:12px}@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;color:inherit;text-decoration:none;display:block}
+.news .thumb{height:150px;background:#ddd center/cover no-repeat}
+.news .thumb.ph{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--c),#0003);font-size:44px}
+.news .body{padding:14px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);padding:2px 9px;border-radius:999px}
+.when{font-size:12px;color:var(--sub);margin-left:8px}
+.news h3{font-size:16px;margin:8px 0 6px;line-height:1.35}.news p{margin:0;font-size:14px;color:var(--sub)}
+.more{display:inline-block;margin-top:10px;font-size:13px;color:var(--accent);font-weight:700}
+.inds{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}@media(min-width:620px){.inds{grid-template-columns:repeat(3,1fr)}}
+.ind{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:10px 12px;display:flex;flex-direction:column}
+.ind span{font-size:12px;color:var(--sub)}.ind b{font-size:16px}.ind em{font-style:normal;font-size:13px;font-weight:700}
+.mnote{font-size:14px;color:var(--sub);margin:10px 2px 12px}
+.pad{padding:14px}.pad h3{margin:2px 0 6px;font-size:15px}.sm{margin:0;font-size:14px;color:var(--sub)}.pad a,.note a{color:var(--accent);font-weight:700;text-decoration:none}
+.meals{display:grid;grid-template-columns:1fr 1fr;gap:10px}.meal{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:12px 14px}
+.meal .ml{font-size:12px;color:var(--sub);display:block}.meal b{font-size:16px}.meal p{margin:4px 0 0;font-size:13px;color:var(--sub)}
+.sch{list-style:none;margin:0;padding:0;font-size:15px}.sch li{padding:5px 0;border-bottom:1px solid var(--line)}.sch li:last-child{border:0}.sd{display:inline-block;min-width:58px;color:var(--sub);font-size:13px}
+.wk{margin:0;padding-left:18px;font-size:14px}.wk li{margin:3px 0}
+.view{margin:8px 0 0!important;padding:8px 10px;background:color-mix(in srgb,var(--accent) 10%,transparent);border-radius:10px;color:var(--ink)!important}
+.tip{padding:14px;margin-top:12px;border-left:5px solid var(--accent)}.tip h3{margin:2px 0 6px;font-size:15px}.tip p{margin:0;font-size:14px;color:var(--sub)}
+.etag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);margin-bottom:4px}
+.emore{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent);text-decoration:none}
+.eco,.stock{padding:14px}.eco h3{margin:0 0 6px;font-size:15px}.eco p,.stock p{margin:0;font-size:14px;color:var(--sub)}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:6px}.flag{font-size:20px}.sh b{flex:1;font-size:15px}
+.sh em{font-style:normal;font-weight:800;font-size:14px}.up{color:var(--up)}.down{color:var(--down)}
+.note{font-size:12px;color:var(--sub);margin:10px 2px 0}
+.quote{margin:0;padding:22px 20px;border-radius:18px;background:var(--card);box-shadow:var(--shadow);font-size:18px;font-weight:600;line-height:1.6;border-left:5px solid var(--accent)}
+.quote footer{margin-top:8px;font-size:13px;font-weight:400;color:var(--sub)}
+footer.foot{margin-top:30px;text-align:center;font-size:12px;color:var(--sub)}
+</style><script>(function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)){location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);}}catch(e){}})();</script></head>
+<body><div class="wrap">
+<header><div class="date">2026.12.9 (수)</div><h1>☕ 오늘의 아침 브리핑</h1></header>
+<section><h2>📅 내 일정</h2><div class="card pad"><ul class="sch"><li><span class="sd">내일</span><b>12:00</b> 당근12시</li></ul></div></section>
+
+<section class="hero">
+  <div class="hero-text"><p>☂️ 이슬비 오는 하루 · 5~7° · 체감 2°</p><p>우산 챙기고 두툼한 겉옷 필수. 젖은 길 위에선 마음도 보폭도 천천히.</p></div>
+  <div class="chips"><div class="chip"><b>관악구</b> 🌦️ 5° / 7° · ☔ 100% · 💨 10m/s</div><div class="chip"><b>서초구</b> 🌦️ 5° / 7° · ☔ 100% · 💨 10m/s</div></div>
+  <div class="commute">🚇 출근 6°(체감 2°) · 퇴근 6°(체감 2°)</div>
+  <div class="strip"><div class="day"><span class="dow">수</span><span class="md">12/9</span><span class="ico">🌦️</span><span class="t"><b>7°</b> 5°</span><span class="w"><i title="비">☔</i></span></div><div class="day"><span class="dow">목</span><span class="md">12/10</span><span class="ico">🌦️</span><span class="t"><b>6°</b> 4°</span><span class="w"><i title="비">☔</i></span></div><div class="day"><span class="dow">금</span><span class="md">12/11</span><span class="ico">🌦️</span><span class="t"><b>7°</b> 1°</span><span class="w"><i title="비">☔</i></span></div><div class="day"><span class="dow">토</span><span class="md">12/12</span><span class="ico">☁️</span><span class="t"><b>5°</b> -2°</span><span class="w"><i title="영하">🥶</i></span></div><div class="day"><span class="dow">일</span><span class="md">12/13</span><span class="ico">🌦️</span><span class="t"><b>7°</b> -1°</span><span class="w"><i title="영하">🥶</i></span></div><div class="day"><span class="dow">월</span><span class="md">12/14</span><span class="ico">❄️</span><span class="t"><b>7°</b> 1°</span><span class="w"><i title="비">☔</i><i title="눈">❄️</i></span></div><div class="day"><span class="dow">화</span><span class="md">12/15</span><span class="ico">☁️</span><span class="t"><b>8°</b> 1°</span><span class="w">&nbsp;</span></div><div class="day"><span class="dow">수</span><span class="md">12/16</span><span class="ico">🌦️</span><span class="t"><b>5°</b> 2°</span><span class="w"><i title="비">☔</i></span></div></div>
+  <p class="weekline">오늘 12/9(수) 약한 이슬비 · 5~7° · 강수확률 100%, 돌풍 10m/s<br>내일 12/10(목) 이슬비 · 4~6° · 강수확률 100%<br>모레 12/11(금) 이슬비 · 1~8° · 아침 쌀쌀, 일교차 큼</p>
+  <div class="weekend"><b>🏕️ 이번 주말은?</b><p>12/12(토) ☁️ -2~5° 흐림 · 12/13(일) 🌦️ -1~8° 약한 비<br>토요일은 비 없이 흐리지만 영하권이라, 따끈한 온천·찜질방이나 영화·전시 같은 실내 코스가 잘 어울려요. 일요일은 이슬비가 오니 카페에서 책 읽기 추천.</p></div>
+</section>
+<section><h2>📰 업계 뉴스</h2><div class="grid">
+<a class="card news" href="https://www.specialtimes.co.kr/news/articleView.html?idxno=495961" rel="noopener noreferrer">
+  <div class="thumb" style="background-image:url('https://www.specialtimes.co.kr/image/logo/snslogo_20240702105118.png')"></div>
+  <div class="body">
+    <span class="tag" style="--c:#7c3aed">✨ 트렌드</span><span class="when">12/9 기사</span>
+    <h3>GS25, 에드워드 리 셰프 협업 연말 홈파티 간편식 2종 출시</h3>
+    <p>BBQ 치킨 스테이크 도시락(5,900원)·자메이카 통다리(9,900원)를 9일 출시. 셰프 협업 상품 누적 판매 2,000만 개로, 연말 간편식도 셰프 IP 경쟁이 이어지는 흐름.</p>
+    <span class="more">기사 보기 →</span>
+  </div>
+</a>
+<a class="card news" href="https://hankyung.com/article/2026120873661" rel="noopener noreferrer">
+  <div class="thumb" style="background-image:url('https://img.hankyung.com/photo/202612/AA.46676309.1.jpg')"></div>
+  <div class="body">
+    <span class="tag" style="--c:#2563eb">📊 시장</span><span class="when">12/8 기사</span>
+    <h3>도미노피자, 11일 겨울 신제품 &#x27;라구 스테이크 피자&#x27; 출시</h3>
+    <p>토마토·화이트 라구 소스로 풍미를 강조한 겨울 신제품. 외식 프랜차이즈가 소스·육류 중심 프리미엄 메뉴로 연말 수요를 노리는 모양새.</p>
+    <span class="more">기사 보기 →</span>
+  </div>
+</a>
+<a class="card news" href="https://www.sidae.com/article/2026120713465250105" rel="noopener noreferrer">
+  <div class="thumb" style="background-image:url('https://menu.sidae.com/moneyweek/thumb/2026/12/07/00/2026120713465250105_1.jpg')"></div>
+  <div class="body">
+    <span class="tag" style="--c:#65a30d">🌾 원재료</span><span class="when">12/7 기사</span>
+    <h3>엔화값 19년 만에 최저, 100엔당 819원대</h3>
+    <p>원/엔 환율이 100엔당 819원 안팎까지 내려 19년 만의 최저 수준. 일본산 원부자재·수입 디저트 단가에는 유리한 환경이라 해외 소싱 검토 때 참고할 만함.</p>
+    <span class="more">기사 보기 →</span>
+  </div>
+</a></div></section>
+
+<section><h2>🍽️ 오늘 뭐 먹지?</h2><div class="meals"><div class="meal"><span class="ml">🍱 점심</span><b>뜨끈한 쌀국수</b><p>이슬비에 체감 2°, 후루룩 한 그릇이면 점심 충전 끝.</p></div><div class="meal"><span class="ml">🌙 저녁</span><b>마라탕</b><p>수요일 퇴근길 보상. 얼얼한 국물로 한 주 반환점 돌파!</p></div></div></section>
+
+<section><h2>📈 오늘의 경제</h2><div class="inds"><div class="ind"><span>코스피</span><b>5,328.41</b><em class="up">+2.00%</em></div><div class="ind"><span>코스닥</span><b>729.53</b><em class="up">+3.15%</em></div><div class="ind"><span>나스닥</span><b>24,026.10</b><em class="up">+0.84%</em></div><div class="ind"><span>S&amp;P500</span><b>7,257.08</b><em class="up">+0.48%</em></div><div class="ind"><span>원/달러</span><b>1,320원</b></div><div class="ind"><span>엔화(100엔)</span><b>819원</b></div></div><p class="mnote">🗞️ 미국 증시가 연준 회의를 앞두고 오르며 숨 고르기 장. 월급 들어오기 전날처럼 다들 결과만 기다리는 분위기예요.</p><div class="grid"><div class="card eco"><h3>엔화값 19년 만에 최저</h3><p>원/엔 환율이 100엔당 819원 안팎으로 내려 약 19년 만에 가장 낮은 수준을 기록.</p><p class="view">💭 <b>생각해볼 관점</b> 엔저 덕에 일본 여행·일본산 수입품 부담이 줄어드는 만큼 수입 원료 단가를 같이 점검해보자.</p><a class="emore" href="https://www.sidae.com/article/2026120713465250105" rel="noopener noreferrer">근거 기사 →</a></div><div class="card eco"><h3>뉴욕증시 상승 마감, 연준 결정 앞두고 기술주 반등</h3><p>S&amp;P500이 0.48% 오른 7,257선에 마감. 연준 금리 결정과 내일 나올 11월 물가가 변수.</p><p class="view">💭 <b>생각해볼 관점</b> 금리와 물가 발표 직전엔 시장이 숨을 죽이니, 발표 후 환율 움직임까지 지켜보자.</p><a class="emore" href="https://m.news.nate.com/view/20261209n03359" rel="noopener noreferrer">근거 기사 →</a></div></div><div class="card tip"><span class="etag">💡 오늘의 머니 팁 · 용어</span><h3>FOMC, 미국 금리를 정하는 회의</h3><p>FOMC는 미국 연준이 기준금리를 정하는 회의로 1년에 8번 열려요. 결정이 나오면 환율과 전 세계 증시가 출렁이기도 해서, 시장이 발표 전부터 숨을 죽이곤 해요.</p><p class="note">※ 참고용 정보이며 특정 상품 추천이 아닙니다. 가입 조건은 공식 안내를 확인하세요.</p></div></section>
+<section><h2>📌 기록해둘 포인트</h2><div class="grid"><div class="card pad"><span class="etag">📌 경제</span><h3>원/엔 환율 19년 만의 최저 흐름</h3><p class="sm">엔저가 이어지면 일본 원료·수입 제품 단가와 소비 흐름에 영향이 큼. 이후 환율 방향을 체크할 것. <a href="https://www.sidae.com/article/2026120713465250105" rel="noopener noreferrer">근거 →</a></p></div></div><p class="note">이 내용은 <a href="../notes.html">📚 모아보기</a>에 날짜별로 저장돼요.</p></section>
+<section><h2>🔎 오늘 주목받는 종목</h2><div class="grid"><div class="card stock"><div class="sh"><span class="flag">🇰🇷</span><b>LG에너지솔루션(373220)</b><em class="down">-2.74%</em></div><p>12월 6일 새벽 외부 사이버 공격이 확인돼 글로벌 생산시설 가동이 중단되면서 7일 주가가 하락. 관련 보안주는 대거 상한가를 기록.</p></div><div class="card stock"><div class="sh"><span class="flag">🇺🇸</span><b>IBM(IBM)</b><em class="up">+6.76%</em></div><p>8일 소프트웨어·사이버보안 기술주 반등 속에 6%대 상승. 나스닥은 0.84% 올라 마감.</p></div></div><p class="note">※ 추천이 아닌 참고용 정보입니다. 투자 판단과 책임은 본인에게 있습니다.</p></section>
+<section><h2>✨ 오늘의 한마디</h2><blockquote class="quote">상상해보자. 창밖엔 눈 덮인 산맥, 손엔 김 나는 커피 한 잔. 파노라마 열차의 카페칸에 앉아 있다면? 오늘 이슬비 출근길은 상상 속 설산 풍경으로 바꿔 타자.</blockquote></section>
+<footer class="foot"><a href="../notes.html">📚 모아보기</a> · 15:11 생성 · 자동 발행</footer>
+</div></body></html>
